@@ -1,0 +1,7 @@
+# macOS
+.DS_Store
+
+# STM32CubeIDE: generated build output and machine-specific settings
+Debug/
+Release/
+.settings/language.settings.xml
